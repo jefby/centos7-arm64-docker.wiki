@@ -14,9 +14,10 @@ https://wiki.centos.org/zh/Cloud/Docker
    |- sig-cloud-instance-build //创建docker image需要的ks文件
 ```
 
-#### 1. 拷贝ami-creator代码库
+#### 1. 克隆代码库
 
-git clone https://github.com/katzj/ami-creator
+git clone https://github.com/jefby/centos7-arm64-docker
+
 #### 2. 编译安装ami-creator
 执行命令python setup.py build，发现提示以下错误
 ```
